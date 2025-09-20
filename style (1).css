@@ -1,0 +1,113 @@
+body{
+    background-color: rgb(90, 140, 163);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+a{
+    text-decoration: none;
+    color: white
+}
+
+.header{
+    background-color: rgb(30, 30, 30);
+    display: flex;
+    padding: 10px;
+}
+
+.header img{
+    width: 64px;
+    height: 64px;
+    margin-left: auto;
+}
+
+.navbar {
+    align-items: center; 
+    display: flex; 
+    gap: 30px;
+    font-size: 20px;
+    margin-left: 30px;
+}
+
+.navactive a {
+    color: rgb(230, 126, 34);
+}
+
+.title{
+    display: flex;
+    justify-self: center;
+    margin: 50px;
+}
+
+h3 {
+    display: flex;
+    justify-self: center;
+    margin: 0px 300px;
+}
+
+.home img{
+    width: 1300px;
+    display: flex;
+    justify-self: center;
+}
+
+.content {
+    font-size: 20px;
+    color: black;
+}
+
+.section1 img{
+    width: 400px;
+}
+
+.imgtitle {
+    margin: 50px 120px;
+}
+
+.section1{
+    display: flex;
+    margin: 10px;
+    text-align: justify;
+    align-items: center;
+}
+
+.section1 img{
+    width: 700px;
+    margin: 0px 100px;
+}
+
+.section1 p{
+    margin: 0px 100px;
+}
+
+.section2{
+    display: flex;
+    margin: 30px;
+    text-align: justify;
+}
+
+.section2 p {
+    margin: 0 auto;
+    text-align: justify;
+    max-width: 700px;
+}
+
+caption {
+    font-size: 30px;
+}
+
+table {
+    background-color: #d0d0d0;
+    border: 3px solid black;
+    border-collapse: solid;
+    border-spacing: 3px;
+    margin: 50px;
+    justify-self: center;
+    
+}
+
+td {
+    padding: 3px;
+    border: 2px solid black;
+    color:  black;
+    text-align: center;
+}
